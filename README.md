@@ -73,3 +73,4 @@ VITE_TREASURY_ADDRESS=5KzPJNwXiSzxNpMbBpMP1JrVVhBGT7CJsGygLhLFFLeW
 Le paiement SOL est réel sur Devnet. Le reveal, la sélection du NFT, l'achat du NFT, le transfert du NFT et le remboursement restent simulés.
 
 Le dashboard V1 utilise localStorage. Il n'est pas sécurisé pour une production publique : un utilisateur peut modifier les valeurs depuis son navigateur. Pour la production, déplacer la configuration dans un backend protégé avec authentification administrateur.
+# gatcha-game-hotcut
